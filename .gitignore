@@ -1,0 +1,6 @@
+# Ignore environment and secret files
+.env
+.env.local
+config.json
+secrets/
+apikeys.txt
